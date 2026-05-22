@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Production Build Output
+dist/
+build/
+
+# Local Environment Secrets
+.env
+.env.local
+.env.*.local
+
+# IDE and System Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
